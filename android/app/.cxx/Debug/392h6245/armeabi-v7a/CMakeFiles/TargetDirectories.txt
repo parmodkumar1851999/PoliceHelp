@@ -1,0 +1,3 @@
+/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/android/app/.cxx/Debug/392h6245/armeabi-v7a/CMakeFiles/appmodules.dir
+/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/android/app/.cxx/Debug/392h6245/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/android/app/.cxx/Debug/392h6245/armeabi-v7a/CMakeFiles/rebuild_cache.dir

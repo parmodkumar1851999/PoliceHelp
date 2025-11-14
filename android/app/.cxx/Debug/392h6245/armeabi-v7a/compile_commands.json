@@ -1,0 +1,7 @@
+[
+{
+  "directory": "/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/android/app/.cxx/Debug/392h6245/armeabi-v7a",
+  "command": "/Users/sndigitechpvtltd/Library/Android/sdk/ndk/29.0.14033849/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi24 --sysroot=/Users/sndigitechpvtltd/Library/Android/sdk/ndk/29.0.14033849/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DRN_SERIALIZABLE_STATE -Dappmodules_EXPORTS -I/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup -I/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/android/app/build/generated/autolinking/src/main/jni -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -fno-limit-debug-info  -fPIC -Wall -Werror -fexceptions -frtti -std=c++20 -DFOLLY_NO_CONFIG=1 -DLOG_TAG=\\\"ReactNative\\\" -o CMakeFiles/appmodules.dir/OnLoad.cpp.o -c /Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup/OnLoad.cpp",
+  "file": "/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup/OnLoad.cpp"
+}
+]

@@ -1,0 +1,4 @@
+/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/android/app/.cxx/Debug/392h6245/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/android/app/.cxx/Debug/392h6245/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/android/app/.cxx/Debug/392h6245/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/android/app/.cxx/Debug/392h6245/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir

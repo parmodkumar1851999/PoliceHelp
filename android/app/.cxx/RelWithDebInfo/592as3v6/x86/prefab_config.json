@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "prefabPath": "/Users/sndigitechpvtltd/.gradle/caches/modules-2/files-2.1/com.google.prefab/cli/2.1.0/aa32fec809c44fa531f01dcfb739b5b3304d3050/cli-2.1.0-all.jar",
+  "packages": [
+    "/Users/sndigitechpvtltd/.gradle/caches/8.14.3/transforms/61210a8b55db381c1b797e124ee8149d/transformed/jetified-react-android-0.81.4-release/prefab",
+    "/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/node_modules/react-native-reanimated/android/build/intermediates/prefab_package/release/prefab",
+    "/Users/sndigitechpvtltd/Downloads/Parmod/PoliceHelp/node_modules/react-native-worklets/android/build/intermediates/prefab_package/release/prefab",
+    "/Users/sndigitechpvtltd/.gradle/caches/8.14.3/transforms/9a286dd65c4f376c5d462d824a29c080/transformed/jetified-hermes-android-0.81.4-release/prefab",
+    "/Users/sndigitechpvtltd/.gradle/caches/8.14.3/transforms/e457b9cfa7110ebd8d475b47539c6760/transformed/jetified-fbjni-0.7.0/prefab"
+  ]
+}

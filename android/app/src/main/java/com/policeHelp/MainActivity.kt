@@ -1,4 +1,4 @@
-package com.policeHelp
+package com.policehelp.app2025
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
